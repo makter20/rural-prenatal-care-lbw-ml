@@ -1,0 +1,19 @@
+rank,area_name,priority,service,reason,pcp_per_100k,pct_pop_whole_hpsa,broadband,linked_per_10k
+1,South Atlantic (small towns),High,Mobile clinics,"Low broadband, so telehealth is harder to use",52.0,10.2,80.0,38.0
+2,West South Central (most rural),High,Travel nurses,Few doctors and large whole-county shortage,34.8,38.7,77.0,34.0
+3,West South Central (small towns),High,Mobile clinics,"Low broadband, so telehealth is harder to use",45.9,19.3,80.0,33.0
+4,South Atlantic (most rural),High,Travel nurses,Few doctors and large whole-county shortage,37.5,35.4,77.0,30.0
+5,Mountain (small towns),Medium,Telehealth,Enough broadband for remote prenatal visits,60.8,19.8,85.0,30.0
+6,Mountain (most rural),High,Mobile clinics,"Low broadband, so telehealth is harder to use",60.7,28.6,81.0,29.0
+7,East South Central (most rural),High,Travel nurses,Few doctors and large whole-county shortage,34.1,42.2,76.0,24.0
+8,Pacific (small towns),Medium,Telehealth,Enough broadband for remote prenatal visits,64.8,35.9,87.0,24.0
+9,East South Central (small towns),High,Mobile clinics,"Low broadband, so telehealth is harder to use",50.9,9.6,81.0,22.0
+10,Pacific (most rural),Low,Monitor (no new service),Below median need on both measures,65.7,39.0,84.0,22.0
+11,East North Central (small towns),Low,Monitor (no new service),Below median need on both measures,50.7,19.2,85.0,20.0
+12,Middle Atlantic (small towns),Low,Monitor (no new service),Below median need on both measures,53.9,1.6,83.0,19.0
+13,Middle Atlantic (most rural) *,Low,Monitor (no new service),Below median need on both measures,37.8,6.6,83.0,19.0
+14,West North Central (most rural),Medium,Travel nurses,Few doctors and large whole-county shortage,49.8,32.1,82.0,18.0
+15,East North Central (most rural),Medium,Travel nurses,Few doctors and large whole-county shortage,43.3,31.3,81.0,17.0
+16,West North Central (small towns),Low,Monitor (no new service),Below median need on both measures,64.5,10.8,85.0,16.0
+17,New England (most rural) *,Low,Monitor (no new service),Below median need on both measures,86.1,2.2,84.0,14.0
+18,New England (small towns) *,Low,Monitor (no new service),Below median need on both measures,89.9,5.1,88.0,13.0

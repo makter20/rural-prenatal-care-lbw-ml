@@ -1,0 +1,4 @@
+cutoff_percentile,n_high,same_priority_pct,same_service_pct
+40,8,83,78
+50,7,100,100
+60,6,78,83

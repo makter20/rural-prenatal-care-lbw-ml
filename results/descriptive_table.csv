@@ -1,0 +1,29 @@
+Variable,Group,births,lbw_births,share_of_births_pct,lbw_rate_pct
+Prenatal care,1st trimester,1486766,116362,74.52,7.83
+Prenatal care,2nd trimester,345829,31036,17.33,8.97
+Prenatal care,3rd trimester or later,98094,7537,4.92,7.68
+Prenatal care,No prenatal care,35341,8068,1.77,22.83
+Prenatal care,Unknown,29084,6025,1.46,20.72
+Payment,Medicaid,954913,95689,47.86,10.02
+Payment,Other,72180,5652,3.62,7.83
+Payment,Private Insurance,840295,59146,42.12,7.04
+Payment,Self Pay,112716,6878,5.65,6.1
+Payment,Unknown or Not Stated,15010,1664,0.75,11.08
+Age group,Under 20,127833,12974,6.41,10.15
+Age group,20-24,514139,43496,25.77,8.46
+Age group,25-29,639650,49956,32.06,7.81
+Age group,30-34,468625,38287,23.49,8.17
+Age group,35-39,201156,19340,10.08,9.61
+Age group,40+,43711,4973,2.19,11.38
+Rural tier,Micropolitan (Nonmetro),1197575,101041,60.03,8.44
+Rural tier,NonCore (Nonmetro),797539,67987,39.97,8.52
+Division,Division 1: New England,56452,4077,2.83,7.22
+Division,Division 2: Middle Atlantic,104453,8053,5.24,7.71
+Division,Division 3: East North Central,359052,26563,18.0,7.4
+Division,Division 4: West North Central,301659,21707,15.12,7.2
+Division,Division 5: South Atlantic,308381,31437,15.46,10.19
+Division,Division 6: East South Central,278222,28373,13.95,10.2
+Division,Division 7: West South Central,295721,25943,14.82,8.77
+Division,Division 8: Mountain,179692,15043,9.01,8.37
+Division,Division 9: Pacific,111482,7833,5.59,7.03
+Total,All rural births,1995114,169028,100.0,8.47

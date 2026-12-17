@@ -1,0 +1,4 @@
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+data/raw/BCD_HPSA_FCT_DET_PC.csv
