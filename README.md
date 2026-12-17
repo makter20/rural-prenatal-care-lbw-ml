@@ -2,7 +2,7 @@
 
 A machine learning approach to targeting prenatal services in rural areas.
 
-**Author:** Mahmuda Akter, M.S. Computer Science, The University of Texas at Austin
+**Author:** Mahmuda Akter, M.S. Computer Science, The University of Texas at Austin<br>
 **Course:** Case Study in Machine Learning, Fall 2026
 
 ## Overview
